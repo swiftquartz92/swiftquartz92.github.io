@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星空丶糖果_手工星空糖果品牌_星空糖果礼盒与甜蜜手信</title>
+<meta name="description" content="星空丶糖果是专注手工星空糖与糖果礼盒的品牌，提供星空棒棒糖、星系软糖、节日甜蜜手信与定制送礼方案，用一颗糖果收藏整片星空。">
+<meta name="keywords" content="星空丶糖果,手工糖果,星空棒棒糖,糖果礼盒,星系软糖,甜蜜手信">
+<link rel="canonical" href="https://www.xingkong-tangguo.example/">
+<meta property="og:title" content="星空丶糖果_手工星空糖果品牌_星空糖果礼盒与甜蜜手信">
+<meta property="og:description" content="星空丶糖果，专注手工星空糖与糖果礼盒，把银河装进一颗糖里。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "星空丶糖果",
+  "alternateName": "星空糖果",
+  "description": "专注手工星空糖与糖果礼盒的甜蜜品牌，提供星空棒棒糖、星系软糖与节日手信定制。",
+  "url": "https://www.xingkong-tangguo.example/",
+  "logo": "https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?auto=format&fit=crop&w=240&q=70",
+  "slogan": "把一整片星空，含在嘴里慢慢化开。",
+  "sameAs": ["https://www.xingkong-tangguo.example/shop"]
+}
+</script>
+<style>
+  :root{
+    --ink:#101a3a;
+    --ink-soft:#3b4670;
+    --night:#0b1233;
+    --night-2:#141c46;
+    --violet:#5b4bd6;
+    --violet-soft:#8b7cf0;
+    --aqua:#2fc3c9;
+    --gold:#f2b544;
+    --rose:#f27a9c;
+    --paper:#f4f6ff;
+    --card:#ffffff;
+    --line:#dfe3f5;
+    --shadow:0 18px 40px -22px rgba(16,26,58,.45);
+    --radius:18px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer}
+  .wrap{width:min(1160px,92vw);margin-inline:auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--violet);color:#fff;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:99}
+  .skip:focus{left:0}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(11,18,51,.94);
+    backdrop-filter:blur(10px);
+    color:#fff;
+    border-bottom:1px solid rgba(255,255,255,.1);
+  }
+  .header-inner{display:flex;align-items:center;gap:1rem;min-height:66px;flex-wrap:nowrap}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.04em;font-size:1.12rem;white-space:nowrap}
+  .logo-mark{
+    width:34px;height:34px;border-radius:50%;flex:none;
+    background:radial-gradient(circle at 32% 30%,#fff6cf 0 12%,var(--gold) 28%,var(--violet) 66%,#241a5c 100%);
+    box-shadow:0 0 0 2px rgba(242,181,68,.35),0 0 22px rgba(139,124,240,.75);
+  }
+  .logo em{font-style:normal;color:var(--gold)}
+  .nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+  .nav a{padding:.5rem .7rem;border-radius:10px;font-size:.94rem;color:#d9ddf5;transition:.2s}
+  .nav a:hover,.nav a:focus-visible{background:rgba(139,124,240,.24);color:#fff;outline:none}
+  .nav a:focus-visible{box-shadow:0 0 0 2px var(--aqua)}
+  .nav-toggle{
+    margin-left:auto;display:none;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+    color:#fff;border-radius:10px;padding:.45rem .8rem;font-size:.9rem
+  }
+  .nav-toggle:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
+  @media (max-width:860px){
+    .nav-toggle{display:inline-block}
+    .nav{
+      position:absolute;left:0;right:0;top:100%;
+      display:none;flex-direction:column;align-items:stretch;gap:.15rem;
+      background:var(--night-2);padding:.7rem 4vw 1rem;border-bottom:1px solid rgba(255,255,255,.12);
+      box-shadow:0 22px 36px -24px #000;
+    }
+    .nav.open{display:flex}
+    .nav a{padding:.72rem .6rem;border-radius:12px}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:
+      radial-gradient(900px 420px at 82% 8%,rgba(91,75,214,.65),transparent 62%),
+      radial-gradient(700px 380px at 8% 92%,rgba(47,195,201,.4),transparent 65%),
+      linear-gradient(160deg,#0b1233,#1a2154 58%,#231a53);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:radial-gradient(1.4px 1.4px at 18% 24%,#fff 48%,transparent 52%),
+      radial-gradient(1.2px 1.2px at 44% 74%,#ffe9a8 48%,transparent 52%),
+      radial-gradient(1.6px 1.6px at 70% 30%,#fff 48%,transparent 52%),
+      radial-gradient(1.2px 1.2px at 88% 66%,#c9f6f8 48%,transparent 52%),
+      radial-gradient(1px 1px at 60% 90%,#fff 48%,transparent 52%),
+      radial-gradient(1px 1px at 30% 50%,#fff 48%,transparent 52%);
+    opacity:.5;
+  }
+  .hero-grid{
+    position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;
+    gap:2.6rem;align-items:center;padding:4.2rem 0 4.6rem;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--gold);background:rgba(242,181,68,.12);
+    border:1px solid rgba(242,181,68,.4);padding:.32rem .8rem;border-radius:999px;
+  }
+  .hero h1{
+    font-size:clamp(1.72rem,4.2vw,2.86rem);line-height:1.28;margin:1rem 0 .9rem;letter-spacing:.01em;
+  }
+  .hero h1 span{color:var(--gold)}
+  .hero p{color:#d7dbf4;font-size:1.02rem;max-width:35em;margin:0 0 1.6rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.7rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.5rem;
+    font-weight:700;font-size:.95rem;border:1px solid transparent;transition:.22s;
+  }
+  .btn-primary{background:linear-gradient(120deg,var(--gold),#f78f4e);color:#2a1a04;box-shadow:0 14px 26px -16px rgba(242,181,68,.95)}
+  .btn-primary:hover{transform:translateY(-2px);filter:brightness(1.05)}
+  .btn-ghost{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.34);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+  .btn:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:0}
+  .hero-stats b{display:block;font-size:1.32rem;color:#fff}
+  .hero-stats span{font-size:.82rem;color:#b9c0e6}
+  .hero-visual{position:relative}
+  .hero-visual img{
+    border-radius:26px;box-shadow:0 34px 60px -30px rgba(0,0,0,.85);
+    border:1px solid rgba(255,255,255,.18);
+  }
+  .float-card{
+    position:absolute;left:-1rem;bottom:-1.3rem;background:rgba(255,255,255,.96);color:var(--ink);
+    border-radius:14px;padding:.7rem .95rem;font-size:.82rem;box-shadow:var(--shadow);
+    display:flex;align-items:center;gap:.55rem;max-width:15rem;
+  }
+  .float-card i{width:10px;height:10px;border-radius:50%;background:var(--aqua);flex:none;box-shadow:0 0 0 4px rgba(47,195,201,.24)}
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr;padding:2.8rem 0 3.2rem;gap:1.8rem}
+    .float-card{left:auto;right:.6rem;bottom:-1rem}
+  }
+
+  /* ---------- section shell ---------- */
+  section{padding:3.6rem 0}
+  .sec-head{max-width:44rem;margin-bottom:2rem}
+  .sec-tag{color:var(--violet);font-weight:800;font-size:.82rem;letter-spacing:.18em;margin:0 0 .5rem}
+  h2{font-size:clamp(1.36rem,2.6vw,1.9rem);line-height:1.35;margin:0 0 .7rem}
+  h3{font-size:1.06rem;margin:0 0 .5rem}
+  .sec-head p{margin:0;color:var(--ink-soft)}
+
+  /* ---------- about ---------- */
+  .about{background:var(--card)}
+  .about-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:2.6rem;align-items:center}
+  .about-grid img{border-radius:20px;box-shadow:var(--shadow)}
+  .about-list{list-style:none;padding:0;margin:1.3rem 0 0;display:grid;gap:.75rem}
+  .about-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+  .about-list li::before{
+    content:"★";color:var(--gold);font-size:.8rem;line-height:1.9;flex:none;
+  }
+  @media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+  /* ---------- products ---------- */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;align-items:center}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.42rem 1rem;font-size:.875rem;transition:.2s;
+  }
+  .chip:hover{border-color:var(--violet-soft);color:var(--violet)}
+  .chip[aria-pressed="true"]{background:var(--violet);border-color:var(--violet);color:#fff;box-shadow:0 10px 20px -14px var(--violet)}
+  .chip:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
+  .grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(258px,1fr))}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9cff0}
+  .card:focus-within{border-color:var(--violet);box-shadow:0 0 0 3px rgba(91,75,214,.16)}
+  .card-img{aspect-ratio:4/3;overflow:hidden;background:#e8ebfa}
+  .card-img img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+  .card:hover .card-img img{transform:scale(1.06)}
+  .card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+  .card-top{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem}
+  .price{color:var(--rose);font-weight:800;font-size:.98rem;white-space:nowrap}
+  .card-body p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+  .card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.55rem}
+  .badge{font-size:.74rem;background:rgba(91,75,214,.1);color:var(--violet);padding:.16rem .6rem;border-radius:999px;font-weight:700}
+  .like-btn{
+    display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+    border-radius:999px;padding:.3rem .72rem;font-size:.82rem;color:var(--ink-soft);transition:.2s;
+  }
+  .like-btn:hover{border-color:var(--rose);color:var(--rose)}
+  .like-btn[aria-pressed="true"]{background:rgba(242,122,156,.13);border-color:var(--rose);color:#c9355f}
+  .like-btn:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
+  .no-result{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:14px;color:var(--ink-soft);font-size:.92rem;background:#fff}
+
+  /* ---------- craft ---------- */
+  .craft{background:linear-gradient(180deg,#0f1740,#1b2358);color:#fff}
+  .craft .sec-tag{color:var(--aqua)}
+  .craft .sec-head p{color:#c5cbea}
+  .steps{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));counter-reset:s}
+  .step{
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);
+    border-radius:var(--radius);padding:1.2rem 1.1rem;transition:.25s;
+  }
+  .step:hover{background:rgba(255,255,255,.11);transform:translateY(-4px);border-color:rgba(242,181,68,.5)}
+  .step::before{
+    counter-increment:s;content:"0" counter(s);
+    display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.12em;
+    color:#2a1a04;background:var(--gold);border-radius:8px;padding:.1rem .48rem;margin-bottom:.7rem;
+  }
+  .step h3{color:#fff;font-size:1rem}
+  .step p{margin:0;font-size:.88rem;color:#c5cbea}
+
+  /* ---------- story / news ---------- */
+  .news-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .news-item{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;transition:.25s;
+  }
+  .news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .news-item time{font-size:.78rem;color:var(--violet);font-weight:700;letter-spacing:.06em}
+  .news-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+  /* ---------- faq ---------- */
+  .faq{background:var(--card)}
+  .faq-list{display:grid;gap:.7rem;max-width:52rem}
+  .faq-item{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+  .faq-item button{
+    width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    background:none;border:0;text-align:left;padding:.9rem 1.05rem;font-weight:700;color:var(--ink);font-size:.96rem;
+  }
+  .faq-item button:hover{background:#f7f8ff}
+  .faq-item button:focus-visible{outline:2px solid var(--violet);outline-offset:-2px}
+  .faq-item button span{flex:none;color:var(--violet);font-size:1.1rem;transition:transform .25s}
+  .faq-item button[aria-expanded="true"] span{transform:rotate(45deg)}
+  .faq-panel{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .faq-panel p{margin:0;padding:0 1.05rem 1rem;font-size:.9rem;color:var(--ink-soft)}
+
+  /* ---------- contact ---------- */
+  .contact{
+    background:linear-gradient(140deg,#141c46,#2b2160 60%,#123c47);color:#fff;
+  }
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:start}
+  .contact h2{color:#fff}
+  .contact .sec-head p{color:#c8cdec}
+  .contact-rows{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.75rem;font-size:.94rem;color:#d6dbf2}
+  .contact-rows b{color:var(--gold)}
+  .panel{
+    background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);
+    border-radius:var(--radius);padding:1.3rem;
+  }
+  .share-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.9rem}
+  .mini{
+    border:1px solid rgba(255,255,255,.34);background:rgba(255,255,255,.08);color:#fff;
+    border-radius:999px;padding:.42rem .95rem;font-size:.84rem;transition:.2s;
+  }
+  .mini:hover{background:rgba(255,255,255,.2)}
+  .mini:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
+  .mini[aria-pressed="true"]{background:var(--gold);color:#2a1a04;border-color:var(--gold);font-weight:700}
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,18px);
+    background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.86rem;
+    box-shadow:0 18px 32px -18px #000;opacity:0;pointer-events:none;transition:.3s;z-index:80
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  @media (max-width:860px){.contact-grid{grid-template-columns:1fr}}
+
+  /* ---------- footer ---------- */
+  .site-footer{background:#080e28;color:#aab2d6;padding:2.6rem 0 1.6rem;font-size:.88rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;margin-bottom:1.6rem}
+  .site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.6rem}
+  .site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem}
+  .site-footer a:hover{color:var(--gold)}
+  .site-footer a:focus-visible{outline:2px solid var(--aqua);outline-offset:2px;border-radius:4px}
+  .copy{border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+  @media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+  .to-top{
+    position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;
+    border:1px solid var(--line);background:#fff;color:var(--violet);font-size:1.05rem;
+    box-shadow:var(--shadow);display:none;place-items:center;z-index:60;
+  }
+  .to-top.show{display:grid}
+  .to-top:hover{background:var(--violet);color:#fff}
+  .to-top:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="星空丶糖果 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>星空<em>丶</em>糖果</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#about">品牌故事</a>
+      <a href="#products">星空糖单</a>
+      <a href="#craft">手作工艺</a>
+      <a href="#news">甜蜜资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与分享</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">手工星空糖 · 甜蜜手信</p>
+        <h1>星空丶糖果：把一整片<span>银河</span>，含在嘴里慢慢化开</h1>
+        <p>星空丶糖果专注手工星空糖与糖果礼盒，用可食用的星云色层、星系夹心和手绘糖衣，让每一次送礼都像递出一小片夜空。无论是生日、纪念日、毕业季还是节日问候，一颗星空糖都是恰到好处的温柔。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">挑选星空糖</a>
+          <a class="btn btn-ghost" href="#craft">看手作工艺</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>36 款</b><span>在售星空糖风味</span></li>
+          <li><b>12 年</b><span>手工熬糖经验</span></li>
+          <li><b>98.6%</b><span>礼盒好评反馈</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?auto=format&fit=crop&w=900&q=75" alt="星空丶糖果的星空棒棒糖，糖体呈现深蓝与金色星点" width="900" height="600" loading="eager">
+        <div class="float-card"><i aria-hidden="true"></i><span>每颗星空糖手工绘制星点，色彩来自天然植物色</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <p class="sec-tag">ABOUT THE BRAND</p>
+        <h2>星空丶糖果，一个关于夜色与甜度的品牌</h2>
+        <p>星空丶糖果诞生于一次深夜的熬糖实验：当深蓝糖浆在锅中缓慢冷却，撒进的金色糖屑被包裹成细碎亮点，像极了抬头时触碰到的星河。从那天起，我们决定把"星空"做成可以含在嘴里的形状，也把"分享"做成品牌的底色。</p>
+        <p>我们坚持小批量手工制作：糖体颜色来自紫薯、蝶豆花、抹茶与草莓的天然萃取，星点使用可食用金粉与糖粒，夹心层则保留果酸与奶香之间的平衡。星空丶糖果不追求过分的甜，而追求一颗糖在口中停留时的层次与回味。</p>
+        <ul class="about-list">
+          <li>天然植物萃取上色，星点使用可食用金粉，口感清爽不腻。</li>
+          <li>每颗星空糖独立包装，便于分享、收藏与随身携带。</li>
+          <li>礼盒支持主题定制，可搭配手写卡片与星空投影小夜灯。</li>
+          <li>低糖配方系列满足更多口味需求，甜度可按场景选择。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1499195333224-3ce974eecb47?auto=format&fit=crop&w=900&q=70" alt="星空丶糖果手工熬糖工作台，糖浆呈现深蓝渐变色" width="900" height="640" loading="lazy">
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-tag">SIGNATURE COLLECTION</p>
+        <h2>星空糖单：从棒棒糖到星系软糖</h2>
+        <p>按风味与场景筛选你喜欢的星空丶糖果。点击标签即可实时过滤，所有产品均为小批量手工制作，建议按需下单、趁鲜品尝。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="星空糖筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="lollipop" aria-pressed="false">星空棒棒糖</button>
+        <button class="chip" data-filter="gummy" aria-pressed="false">星系软糖</button>
+        <button class="chip" data-filter="gift" aria-pressed="false">糖果礼盒</button>
+        <button class="chip" data-filter="lowsugar" aria-pressed="false">低糖系列</button>
+      </div>
+      <div class="grid" id="productGrid">
+        <article class="card" data-cat="lollipop">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1575224300306-1b8da36134ec?auto=format&fit=crop&w=600&q=70" alt="银河之心星空棒棒糖，深蓝糖体带金色星点" width="600" height="450" loading="lazy"></div>
+          <div class="card-body">
+            <div class="card-top"><h3>银河之心棒棒糖</h3><span class="price">¥18</span></div>
+            <p>蝶豆花深蓝糖体，内嵌可食用金粉星点，入口先甜后清，适合作为生日小礼。</p>
+            <div class="card-meta"><span class="badge">招牌</span><button class="like-btn" data-likes="128" aria-pressed="false">♡ <span>128</span></button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gummy">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?auto=format&fit=crop&w=600&q=70" alt="星系软糖罐装，彩色的星空丶糖果软糖" width="600" height="450" loading="lazy"></div>
+          <div class="card-body">
+            <div class="card-top"><h3>星系软糖罐</h3><span class="price">¥42</span></div>
+            <p>紫薯、抹茶与草莓三层软糖，Q 弹夹心，适合办公室分享与追剧时光。</p>
+            <div class="card-meta"><span class="badge">分享装</span><button class="like-btn" data-likes="96" aria-pressed="false">♡ <span>96</span></button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=600&q=70" alt="星空丶糖果礼盒，深蓝礼盒内装多支星空棒棒糖" width="600" height="450" loading="lazy"></div>
+          <div class="card-body">
+            <div class="card-top"><h3>夜空限定礼盒</h3><span class="price">¥168</span></div>
+            <p>九支不同星象主题的星空棒棒糖，附手写星图卡片与投影小夜灯，送人很稳。</p>
+            <div class="card-meta"><span class="badge">送礼首选</span><button class="like-btn" data-likes="210" aria-pressed="false">♡ <span>210</span></button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="lowsugar">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=600&q=70" alt="低糖星空糖，浅蓝色糖体搭配银色星屑" width="600" height="450" loading="lazy"></div>
+          <div class="card-body">
+            <div class="card-top"><h3>低糖星屑薄荷糖</h3><span class="price">¥26</span></div>
+            <p>薄荷与青提的清爽组合，甜度降低，适合饭后与长时间办公时提神。</p>
+            <div class="card-meta"><span class="badge">低糖</span><button class="like-btn" data-likes="74" aria-pressed="false">♡ <span>74</span></button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="lollipop">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1600431521340-491eca880813?auto=format&fit=crop&w=600&q=70" alt="流星雨星空棒棒糖，糖体带白色流星纹路" width="600" height="450" loading="lazy"></div>
+          <div class="card-body">
+            <div class="card-top"><h3>流星雨棒棒糖</h3><span class="price">¥16</span></div>
+            <p>草莓与酸奶的双层风味，白色糖丝模拟流星轨迹，酸甜平衡不齁。</p>
+            <div class="card-meta"><span class="badge">新品</span><button class="like-btn" data-likes="53" aria-pressed="false">♡ <span>53</span></button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1514517220017-8ce97a34a7b6?auto=format&fit=crop&w=600&q=70" alt="星空丶糖果的节日糖果手提礼袋" width="600" height="450" loading="lazy"></div>
+          <div class="card-body">
+            <div class="card-top"><h3>节日手提糖袋</h3><span class="price">¥88</span></div>
+            <p>六颗精选星空糖与两颗星系软糖组合，轻巧好提，适合伴手礼与探访问候。</p>
+            <div class="card-meta"><span class="badge">轻礼</span><button class="like-btn" data-likes="141" aria-pressed="false">♡ <span>141</span></button></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">当前筛选下暂无星空糖，试试切换其他标签。</p>
+    </div>
+  </section>
+
+  <section class="craft" id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-tag">HOW IT'S MADE</p>
+        <h2>一颗星空丶糖果要经过四道手作</h2>
+        <p>星空糖的难点不在甜，而在"像不像一片夜空"。星空丶糖果把制作拆成四步，每一步都由同一位熬糖师完成，以保证同一盒里的颜色与星点气质统一。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>熬糖与配色</h3>
+          <p>以低温慢熬的糖浆为底，加入蝶豆花、紫薯等植物色萃取，观察糖液从透亮到深邃的渐变，颜色过深会遮盖星点，过浅则失去夜空的层次。</p>
+        </article>
+        <article class="step">
+          <h3>点星与拉丝</h3>
+          <p>在糖体半凝时撒入可食用金粉与糖粒，用细针牵引出流星般的糖丝。星点分布不能均匀，留出深浅不一的疏密，才是自然的夜空。</p>
+        </article>
+        <article class="step">
+          <h3>夹心与定型</h3>
+          <p>夹心层在糖体完全冷却前注入，保证咬开时有流动感。定型环节对湿度敏感，工作室常年控温控湿，让每一颗糖的形状都干净利落。</p>
+        </article>
+        <article class="step">
+          <h3>手绘与封装</h3>
+          <p>糖衣上的星象图案由手绘完成，随后独立包装并装入礼盒。每盒附一张星图卡片，记录这一批星空糖的配色与制作日期。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-tag">SWEET NOTES</p>
+        <h2>甜蜜资讯与星空丶糖果现场</h2>
+        <p>关于星空糖的口味实验、节日主题与用户分享，我们持续记录这些细小的甜度变化。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-11-26">2026.11.26</time>
+          <h3>冬季限定"雪夜星轨"上线</h3>
+          <p>以青提与奶油为底，糖体呈现浅蓝到银白的过渡，星点改用银色糖屑，更接近落雪后的安静夜空。首批限量供应，礼盒内附雪夜星图卡。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-12">2026.11.12</time>
+          <h3>低糖系列新增青提薄荷口味</h3>
+          <p>经历了七轮配比测试，星空丶糖果把低糖星屑薄荷糖的甜度继续下调，让薄荷的清凉更清晰，饭后含一颗尤其舒服。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026.10.30</time>
+          <h3>门店星空糖手作体验开放预约</h3>
+          <p>每周末开放小班手作体验，参与者可以亲手点星、拉丝并带走六支自制的星空棒棒糖。名额有限，适合朋友同行与亲子家庭。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-15">2026.10.15</time>
+          <h3>一盒星空糖的毕业季回访</h3>
+          <p>许多顾客把夜空限定礼盒作为毕业礼物寄给远方的朋友。有人反馈说，糖吃完后把星图卡片贴在书桌前，像留了一小片共同的夜空。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-09-28">2026.09.28</time>
+          <h3>关于糖体颜色的说明</h3>
+          <p>由于植物萃取的批次差异，星空丶糖果的深蓝色调会在不同批次间略有深浅变化，这是手工制作的自然痕迹，也是每盒星空糖独一无二的原因。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-09-09">2026.09.09</time>
+          <h3>星空糖与咖啡的搭配笔记</h3>
+          <p>浅烘咖啡适合搭配流星雨棒棒糖，酸感彼此呼应；深烘则更适合银河之心，苦甜之间更能突出金粉星点的余韵。我们整理了一份搭配小抄。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-tag">FAQ</p>
+        <h2>关于星空丶糖果的常见问题</h2>
+        <p>购买、保存与定制相关的问题，先在这里找找答案。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false" aria-controls="faq-a1" id="faq-b1">星空糖的星点是可食用的吗？<span aria-hidden="true">＋</span></button>
+          <div class="faq-panel" id="faq-a1" role="region" aria-labelledby="faq-b1"><p>是可食用的。星空丶糖果使用符合标准的可食用金粉与糖屑制作星点，入口没有颗粒感，颜色来自植物萃取，请放心品尝。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false" aria-controls="faq-a2" id="faq-b2">糖果礼盒可以定制主题吗？<span aria-hidden="true">＋</span></button>
+          <div class="faq-panel" id="faq-a2" role="region" aria-labelledby="faq-b2"><p>可以。礼盒支持生日、毕业、纪念日与节日主题定制，可搭配手写卡片与星图卡。建议提前七天下单，以便安排手绘糖衣与包装。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false" aria-controls="faq-a3" id="faq-b3">星空糖应该如何保存？<span aria-hidden="true">＋</span></button>
+          <div class="faq-panel" id="faq-a3" role="region" aria-labelledby="faq-b3"><p>建议置于阴凉干燥处，避免阳光直射与高温。独立包装未拆封可保存约三个月；拆封后请尽快食用，以免受潮影响口感与星点光泽。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false" aria-controls="faq-a4" id="faq-b4">低糖系列适合哪些人？<span aria-hidden="true">＋</span></button>
+          <div class="faq-panel" id="faq-a4" role="region" aria-labelledby="faq-b4"><p>低糖系列更适合偏好清爽口味、控制日常糖分摄入的人群。它依然保留星空丶糖果的风味层次，但甜度更低，薄荷与青提的清香更突出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false" aria-controls="faq-a5" id="faq-b5">可以到店体验手作吗？<span aria-hidden="true">＋</span></button>
+          <div class="faq-panel" id="faq-a5" role="region" aria-labelledby="faq-b5"><p>可以。门店每周末开放小班手作体验，包含点星、拉丝与封装环节，成品可带走六支自制星空棒棒糖。建议提前预约，避免名额满员。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="sec-tag">CONTACT &amp; SHARE</p>
+        <h2>把这片星空，分享给在意的人</h2>
+        <p>想定制一盒专属星空糖，或想了解门店手作体验的时间安排，欢迎随时联系星空丶糖果。我们也期待听到你与一颗糖之间的小故事。</p>
+        <ul class="contact-rows">
+          <li><b>门店地址：</b>星河路 27 号 星空糖作体验店（周末开放手作）</li>
+          <li><b>定制咨询：</b>工作日 10:00–18:00 在线接待</li>
+          <li><b>礼盒发货：</b>下单后 48 小时内独立打包寄出</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>互动一下</h3>
+        <p style="font-size:.9rem;color:#d6dbf2;margin:.2rem 0 0">收藏本页、复制页面链接或分享给朋友，都可以在这里一次完成。</p>
+        <div class="share-row">
+          <button class="mini" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+          <button class="mini" id="copyBtn">复制链接</button>
+          <button class="mini" id="shareBtn">分享提示</button>
+          <button class="mini" id="topBtn2">回到顶部</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>星空丶糖果</h3>
+        <p>手工星空糖与糖果礼盒品牌，用一颗糖收藏整片夜空。星空棒棒糖、星系软糖、节日甜蜜手信，都可以在这里找到。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#products">星空糖单</a></li>
+          <li><a href="#craft">手作工艺</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>甜蜜分类</h3>
+        <ul>
+          <li><a href="#products">星空棒棒糖</a></li>
+          <li><a href="#products">星系软糖</a></li>
+          <li><a href="#products">糖果礼盒</a></li>
+          <li><a href="#products">低糖系列</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 星空丶糖果 · 保留所有权利</span>
+      <span>手工制作 · 独立包装 · 甜蜜分享</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function () {
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  siteNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 860) {
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  // 星空糖标签筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+      chip.setAttribute('aria-pressed', 'true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function (card) {
+        var match = f === 'all' || card.getAttribute('data-cat') === f;
+        card.style.display = match ? '' : 'none';
+        if (match) shown++;
+      });
+      noResult.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  // 点赞数字变化
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var next = pressed ? base : base + 1;
+      span.textContent = next;
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.firstChild.textContent = pressed ? '♡ ' : '♥ ';
+    });
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 收藏状态切换
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function () {
+    var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+    favBtn.textContent = pressed ? '☆ 收藏本页' : '★ 已收藏';
+    showToast(pressed ? '已取消收藏' : '已收藏本页，星空糖单随时回来看看');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('链接已复制，去分享这片星空吧');
+      }, function () {
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('链接地址：' + url);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share({ title: '星空丶糖果', text: '把一整片星空含在嘴里', url: window.location.href }).catch(function () {});
+    } else {
+      showToast('分享给朋友：复制链接后发送即可');
+    }
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = document.getElementById(btn.getAttribute('aria-controls'));
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : panel.scrollHeight + 'px';
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 520) { toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  function goTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+  toTop.addEventListener('click', goTop);
+  document.getElementById('topBtn2').addEventListener('click', goTop);
+</script>
+</body>
+</html>
